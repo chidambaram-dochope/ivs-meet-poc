@@ -1,0 +1,8 @@
+{
+    "name": "workmates/ivs-meet-poc",
+    "description": "1:1 video call + chat POC on Amazon IVS Real-Time and IVS Chat (PHP, Apache, MariaDB)",
+    "require": {
+        "php": ">=8.1",
+        "aws/aws-sdk-php": "^3.0"
+    }
+}
